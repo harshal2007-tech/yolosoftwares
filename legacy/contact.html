@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Contact — Yolosoftwares</title>
+<meta name="description" content="Say hi. Email us. Start a project. We reply to everything." />
+<link rel="icon" type="image/png" href="assets/yolo-logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+
+<div data-nav></div>
+
+<!-- CONTACT HERO -->
+<section class="contact-hero">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center;">
+      <span class="eyebrow" style="justify-content:center;">Say hi</span>
+      <h1 style="margin-top: 20px;">Let's <span class="swash">launch</span><br/>something loud.</h1>
+      <p class="page-lede" style="margin-left:auto; margin-right:auto; text-align:center;">
+        Drop us a note. We read every one. We reply to every one. Usually within a day, sometimes within an hour if the coffee is good.
+      </p>
+    </div>
+
+    <div class="email-hero reveal">
+      <a href="mailto:hello@yolosoftwares.com" class="email-big">
+        <span class="hand">write to us at</span>
+        <b>hello@yolosoftwares.com</b>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT GRID -->
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="contact-grid">
+
+      <!-- Form -->
+      <div class="reveal">
+        <span class="eyebrow">Or use the form</span>
+        <h2 style="margin-top:16px; font-size: clamp(2rem, 4vw, 3.2rem);">Tell us about<br/>your thing.</h2>
+        <p style="color:var(--muted); margin-top:16px; max-width: 40ch;">
+          The more you tell us up front, the better our first reply. Don't overthink it — even one sentence is a fine start.
+        </p>
+
+        <form class="contact-form" onsubmit="event.preventDefault(); handleSubmit(this);">
+          <div class="field">
+            <label>Your name</label>
+            <input type="text" name="name" placeholder="Ada Lovelace" required />
+          </div>
+          <div class="field">
+            <label>Email</label>
+            <input type="email" name="email" placeholder="ada@company.com" required />
+          </div>
+          <div class="field">
+            <label>Company (optional)</label>
+            <input type="text" name="company" placeholder="Where you work" />
+          </div>
+
+          <div class="field">
+            <label>What do you want to build?</label>
+            <div class="pick-grid">
+              <label class="pick"><input type="radio" name="type" value="web" required /><span>Web app</span></label>
+              <label class="pick"><input type="radio" name="type" value="mobile" /><span>Mobile app</span></label>
+              <label class="pick"><input type="radio" name="type" value="saas" /><span>SaaS build</span></label>
+              <label class="pick"><input type="radio" name="type" value="landing" /><span>Landing page</span></label>
+              <label class="pick"><input type="radio" name="type" value="other" /><span>Not sure yet</span></label>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Budget range</label>
+            <div class="pick-grid">
+              <label class="pick"><input type="radio" name="budget" value="6-18" /><span>$6k–$18k</span></label>
+              <label class="pick"><input type="radio" name="budget" value="18-42" /><span>$18k–$42k</span></label>
+              <label class="pick"><input type="radio" name="budget" value="42-100" /><span>$42k–$100k</span></label>
+              <label class="pick"><input type="radio" name="budget" value="100+" /><span>$100k+</span></label>
+              <label class="pick"><input type="radio" name="budget" value="unsure" /><span>No idea</span></label>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Tell us the shape of the thing</label>
+            <textarea name="message" rows="5" placeholder="A sentence, a paragraph, a rambling essay — whichever. What are you building? Who's it for? What's the deadline?"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--big" style="width: fit-content;">
+            Send it
+            <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+
+          <p style="font-size: 13px; color:var(--muted);">
+            No CRM funnel, no drip campaign. A human replies.
+          </p>
+        </form>
+      </div>
+
+      <!-- Sidebar -->
+      <div class="contact-side">
+        <div class="card side-card reveal">
+          <div class="side-icon">✉</div>
+          <h4>Email us directly</h4>
+          <p>The fastest way. We reply within a day, usually faster.</p>
+          <a href="mailto:hello@yolosoftwares.com" class="side-link">hello@yolosoftwares.com →</a>
+        </div>
+
+        <div class="card side-card reveal">
+          <div class="side-icon">◐</div>
+          <h4>Studio hours</h4>
+          <p>Mon–Fri · 9:00 to 18:00 across Bangalore &amp; Berlin.</p>
+          <span class="side-sub">Weekends we're mostly offline. That's on purpose.</span>
+        </div>
+
+        <div class="card side-card reveal">
+          <div class="side-icon">✦</div>
+          <h4>Where we are</h4>
+          <p>Two bases, plus wherever we can find good coffee.</p>
+          <div class="locations">
+            <div>
+              <b>Bangalore</b>
+              <span>Indiranagar, IN</span>
+            </div>
+            <div>
+              <b>Berlin</b>
+              <span>Kreuzberg, DE</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card card--blue side-card reveal">
+          <div class="side-icon" style="background:rgba(255,255,255,0.2);">⚡</div>
+          <h4 style="color:#fff;">Booking Q3 · 2 slots left</h4>
+          <p style="color: rgba(255,255,255,0.85);">We take a max of 4 projects at a time. Get in touch before Q4.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHAT HAPPENS NEXT -->
+<section class="section section--off">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="reveal">
+        <span class="eyebrow">What happens next</span>
+        <h2 style="margin-top:16px;">Zero mystery.</h2>
+      </div>
+      <p class="lede reveal">After you hit send, here's exactly what happens. No black box, no "our team will be in touch shortly".</p>
+    </div>
+
+    <div class="next-steps">
+      <div class="next-step reveal">
+        <div class="bignum">01</div>
+        <h4>You send it</h4>
+        <p>Form goes directly to our shared inbox. Not a CRM, not a Zapier chain — an inbox with actual humans.</p>
+      </div>
+      <div class="next-step reveal">
+        <div class="bignum">02</div>
+        <h4>We reply</h4>
+        <p>Within one working day. Either "yes let's talk" with 2–3 quick questions, or "here's why we're not the right fit + who might be".</p>
+      </div>
+      <div class="next-step reveal">
+        <div class="bignum">03</div>
+        <h4>45-min call</h4>
+        <p>A real conversation. No pitch deck, no "discovery framework". We ask about the thing, you ask about us.</p>
+      </div>
+      <div class="next-step reveal">
+        <div class="bignum">04</div>
+        <h4>Proposal</h4>
+        <p>Within 3 days: scope, timeline, price, team. One page. No jargon. If it's a yes, we shake hands and start.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="section section--blue final-band">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center;">
+      <div class="hand" style="color: rgba(255,255,255,0.9); font-size: clamp(2rem, 5vw, 3.5rem); transform: rotate(-3deg); display: inline-block;">
+        seriously though —
+      </div>
+      <h2 style="color:#fff; margin-top: 12px;">You only launch once.</h2>
+      <p style="color: rgba(255,255,255,0.85); margin-top: 20px; font-size: 18px;">Might as well launch it right.</p>
+    </div>
+  </div>
+</section>
+
+<div data-footer></div>
+
+<style>
+.contact-hero {
+  padding: clamp(56px, 8vw, 100px) 0 clamp(40px, 6vw, 80px);
+  background:
+    radial-gradient(800px 400px at 50% -20%, rgba(27,77,255,0.10), transparent 60%),
+    var(--white);
+}
+.contact-hero h1 { font-size: clamp(3rem, 8vw, 7rem); }
+
+.email-hero {
+  margin-top: 56px;
+  display: flex;
+  justify-content: center;
+}
+.email-big {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 32px 48px;
+  background: var(--ink);
+  color: #fff;
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--ink);
+  box-shadow: 8px 8px 0 var(--blue);
+  transition: transform .2s, box-shadow .2s;
+  position: relative;
+}
+.email-big:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 12px 12px 0 var(--blue);
+}
+.email-big .hand {
+  color: rgba(255,255,255,0.6);
+  font-size: 22px;
+}
+.email-big b {
+  font-family: var(--f-display);
+  font-size: clamp(1.6rem, 4vw, 2.8rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.email-big svg {
+  width: 24px; height: 24px;
+  color: var(--blue);
+  position: absolute;
+  top: 24px; right: 24px;
+  transition: transform .2s;
+}
+.email-big:hover svg { transform: translateX(4px) rotate(-8deg); }
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: clamp(40px, 6vw, 72px);
+  align-items: start;
+}
+@media (max-width: 900px) {
+  .contact-grid { grid-template-columns: 1fr; }
+}
+
+.contact-form {
+  margin-top: 40px;
+  display: grid;
+  gap: 24px;
+}
+.field { display: grid; gap: 8px; }
+.field label {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--ink);
+}
+.field input,
+.field textarea {
+  font-family: var(--f-body);
+  font-size: 16px;
+  padding: 16px 18px;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--ink);
+  transition: box-shadow .15s, transform .15s;
+  resize: vertical;
+}
+.field input:focus,
+.field textarea:focus {
+  outline: none;
+  box-shadow: 4px 4px 0 var(--blue);
+  transform: translate(-2px, -2px);
+}
+.field input::placeholder,
+.field textarea::placeholder { color: #9AA0B4; }
+
+.pick-grid {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.pick { position: relative; cursor: pointer; }
+.pick input { position: absolute; opacity: 0; pointer-events: none; }
+.pick span {
+  display: inline-block;
+  padding: 10px 18px;
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-pill);
+  background: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  transition: background .15s, color .15s, transform .15s;
+}
+.pick:hover span { transform: translateY(-2px); }
+.pick input:checked + span {
+  background: var(--blue);
+  color: #fff;
+  border-color: var(--blue);
+}
+
+.contact-side {
+  display: grid;
+  gap: 16px;
+  margin-top: 40px;
+}
+.side-card {
+  padding: 24px 26px;
+  display: grid;
+  gap: 8px;
+  align-content: start;
+}
+.side-icon {
+  width: 44px; height: 44px;
+  border-radius: 12px;
+  background: var(--blue-tint);
+  color: var(--blue);
+  display: grid; place-items: center;
+  font-size: 22px;
+  border: 2px solid var(--ink);
+  margin-bottom: 8px;
+}
+.side-card h4 { font-size: 20px; }
+.side-card p { color: var(--muted); font-size: 15px; line-height: 1.5; }
+.card--blue.side-card p { color: rgba(255,255,255,0.85); }
+.side-link {
+  color: var(--blue);
+  font-weight: 700;
+  font-size: 15px;
+  margin-top: 6px;
+  display: inline-block;
+}
+.side-sub { font-size: 13px; color: var(--muted); margin-top: 2px; }
+.locations {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.locations b {
+  display: block;
+  font-family: var(--f-display);
+  font-size: 18px;
+  letter-spacing: -0.01em;
+  margin-bottom: 2px;
+}
+.locations span { font-size: 13px; color: var(--muted); }
+
+.next-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+.next-step {
+  padding: 32px 28px;
+  background: #fff;
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-lg);
+  transition: transform .22s, box-shadow .22s;
+}
+.next-step:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: var(--shadow-hard);
+}
+.next-step .bignum { font-size: clamp(3rem, 5vw, 4.5rem); margin-bottom: 12px; }
+.next-step h4 { font-size: 22px; margin-bottom: 10px; }
+.next-step p { color: var(--muted); font-size: 15px; line-height: 1.5; }
+@media (max-width: 900px) { .next-steps { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 500px) { .next-steps { grid-template-columns: 1fr; } }
+
+.final-band {
+  padding: clamp(72px, 12vw, 140px) 0;
+  border-top: 2px solid var(--ink);
+}
+.final-band h2 { font-size: clamp(3rem, 8vw, 7rem); }
+</style>
+
+<script src="assets/site.js"></script>
+<script>
+function handleSubmit(form) {
+  const btn = form.querySelector('button[type="submit"]');
+  const orig = btn.innerHTML;
+  btn.innerHTML = 'Sent! We\'ll reply within a day ✓';
+  btn.style.background = '#0F9D58';
+  btn.style.borderColor = '#0F9D58';
+  btn.style.color = '#fff';
+  btn.disabled = true;
+  setTimeout(() => {
+    form.reset();
+    btn.innerHTML = orig;
+    btn.style.background = '';
+    btn.style.borderColor = '';
+    btn.style.color = '';
+    btn.disabled = false;
+  }, 4000);
+}
+</script>
+</body>
+</html>

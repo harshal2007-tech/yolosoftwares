@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Team</title>
+  <meta name="description" content="Meet the three people behind the launch." />
+  <meta name="theme-color" content="#0040fa" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="team.css" />
+  <link rel="icon" href="favicon.png" type="image/png" />
+</head>
+<body>
+  <div class="team">
+    <header class="topbar">
+      <a class="topbar__brand" href="index.html" aria-label="Home">
+        <img class="topbar__logo" src="logo.png" width="96" height="84" alt="You Only Launch Once" />
+      </a>
+
+      <nav class="topbar__nav" aria-label="Primary">
+        <a href="index.html">home</a>
+        <a href="index.html">our salads</a>
+        <a href="index.html">who we are</a>
+        <a href="index.html">stockists</a>
+        <a href="index.html">why us</a>
+        <a href="index.html">contact</a>
+        <a href="team.html" aria-current="page">team</a>
+      </nav>
+    </header>
+
+    <main class="stage">
+      <div class="stage__copy">
+        <p class="eyebrow">you only launch once</p>
+        <h1 class="stage__title">the team<span class="stage__period">.</span></h1>
+        <p class="stage__lede">
+          Three people. One shot. We build the things worth launching.
+          And we do it together.
+        </p>
+      </div>
+
+      <figure class="stage__portrait">
+        <!-- Light and motion live here, behind the trio only. -->
+        <div class="portrait-glow" aria-hidden="true">
+          <span class="portrait-glow__blue"></span>
+          <span class="portrait-glow__ice"></span>
+          <span class="portrait-glow__rays"></span>
+          <span class="portrait-glow__beam portrait-glow__beam--a"></span>
+          <span class="portrait-glow__beam portrait-glow__beam--b"></span>
+          <span class="portrait-glow__grain"></span>
+        </div>
+
+        <img
+          class="stage__photo"
+          src="team.png"
+          width="1579"
+          height="996"
+          alt="The three founders standing together in black and white"
+          fetchpriority="high"
+        />
+        <figcaption class="stage__caption">the crew <span>/</span> pune</figcaption>
+      </figure>
+    </main>
+
+    <footer class="team-foot">
+      <span class="team-foot__copy">2026</span>
+    </footer>
+  </div>
+
+  <script src="team.js" defer></script>
+</body>
+</html>

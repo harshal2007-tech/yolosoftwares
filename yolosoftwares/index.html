@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Newsletter</title>
+  <meta name="description" content="Sign up for our newsletter." />
+  <meta name="theme-color" content="#0040FA" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="favicon.png" type="image/png" />
+</head>
+<body>
+  <footer class="newsletter" aria-labelledby="newsletter-title">
+    <div class="newsletter__inner">
+      <!-- 1 · sign-up -->
+      <section class="signup">
+        <h2 class="signup__title" id="newsletter-title">Sign up for our newsletter</h2>
+
+        <form class="field" id="newsletter-form" novalidate>
+          <div class="field__row">
+            <label class="visually-hidden" for="email">e-mail</label>
+            <input
+              class="field__input"
+              id="email"
+              name="email"
+              type="email"
+              inputmode="email"
+              autocomplete="email"
+              placeholder="e-mail"
+              required
+            />
+            <button class="field__submit" type="submit" aria-label="Subscribe to the newsletter">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M12 24C18.627 24 24 18.627 24 12C24 5.373 18.627 0 12 0C5.373 0 0 5.373 0 12C0 18.627 5.373 24 12 24ZM17.612 12.47C17.796 12.277 17.796 11.973 17.612 11.779L13.674 7.654L12.951 8.345L16.081 11.624H6.75V12.624L16.081 12.624L12.951 15.904L13.674 16.595L17.612 12.47Z" />
+              </svg>
+            </button>
+          </div>
+          <p class="field__note" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <!-- 2 · navigation / contact -->
+      <div class="footnav">
+        <nav class="footnav__links" aria-label="Footer">
+          <a href="#">Our Salads</a>
+          <a href="#">Who We Are</a>
+          <a href="#">Stockists</a>
+          <a href="#">Why Us</a>
+          <a href="#">Contact</a>
+          <a href="team.html">Team</a>
+        </nav>
+
+        <div class="footnav__contact">
+          <address class="address">Pune<br />Maharashtra<br />India</address>
+
+          <ul class="social" aria-label="Social">
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 3 · back to top -->
+      <a class="to-top" href="#top" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" width="60" height="60" aria-hidden="true" focusable="false">
+          <path fill-rule="evenodd" clip-rule="evenodd"
+            d="M12 24C18.627 24 24 18.627 24 12C24 5.373 18.627 0 12 0C5.373 0 0 5.373 0 12C0 18.627 5.373 24 12 24ZM17.612 12.47C17.796 12.277 17.796 11.973 17.612 11.779L13.674 7.654L12.951 8.345L16.081 11.624H6.75V12.624L16.081 12.624L12.951 15.904L13.674 16.595L17.612 12.47Z" />
+        </svg>
+      </a>
+
+      <!-- 4 · logo -->
+      <div class="brand">
+        <img
+          class="brand__logo"
+          src="logo.png"
+          width="1157"
+          height="1017"
+          alt="You Only Launch Once"
+          decoding="async"
+        />
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
